@@ -53,7 +53,7 @@ Artigo completo: [niobio.si](https://niobio.si/artigos/tokenizador.html) · [art
 2. Prova aberta, com 200 casos fictícios
 3. Mistura de dados, em modelos de 100 milhões de parâmetros
 4. Modelos de 250 milhões, 500 milhões e 1 bilhão
-5. Versão binária própria
+5. Versão ternária própria
 
 Ainda não há modelos publicados. Tokenizador, testes e modelos serão publicados conforme cada etapa for concluída, inclusive o que não funcionar.
 
@@ -110,7 +110,7 @@ Full article: [niobio.si](https://niobio.si/en/articles/tokenizer.html) · [arti
 2. Open benchmark, with 200 fictional cases
 3. Data mix, on 100-million-parameter models
 4. Models with 250 million, 500 million and 1 billion parameters
-5. Our own binary version
+5. Our own ternary version
 
 No models have been released yet. The tokenizer, tests and models will be published as each stage is completed, including what does not work.
 
@@ -167,7 +167,7 @@ Artículo completo: [niobio.si](https://niobio.si/es/articulos/tokenizador.html)
 2. Prueba abierta, con 200 casos ficticios
 3. Mezcla de datos, en modelos de 100 millones de parámetros
 4. Modelos de 250 millones, 500 millones y 1000 millones
-5. Versión binaria propia
+5. Versión ternaria propia
 
 Todavía no hay modelos publicados. El tokenizador, las pruebas y los modelos se publicarán a medida que termine cada etapa, incluso lo que no funcione.
 
